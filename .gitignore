@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+theme_backup*/
+TSP_Backups/
+apply_*theme*.py
+apply_luxury_corporate*.py
+apply_final_ui*.py
+fix_v4*.py
+.env
+.streamlit/secrets.toml
+.vscode/
